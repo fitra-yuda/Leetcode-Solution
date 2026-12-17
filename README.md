@@ -2668,4 +2668,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/fitra-yuda/Leetcode-Solution/tree/master/0069-sqrtx) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1458-max-dot-product-of-two-subsequences](https://github.com/fitra-yuda/Leetcode-Solution/tree/master/1458-max-dot-product-of-two-subsequences) |
 <!---LeetCode Topics End-->
